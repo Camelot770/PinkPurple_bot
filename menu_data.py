@@ -1,0 +1,190 @@
+# Меню Pink Purple
+
+MENU = {
+    "smoothie": {
+        "name": "🥤 Смузи",
+        "description": "100% натуральности!",
+        "items": {
+            "yogurt_smoothie": {"name": "Ягодный смузи", "desc": "Ягодная свежесть в стакане!", "price": 489, "volume": "500мл"},
+            "kiwi_cucumber": {"name": "Киви-Огурец", "desc": "Кисло-свежий ритм для твоего дня!", "price": 489, "volume": "500мл"},
+            "mango_banana": {"name": "Манго-Банан", "desc": "Манговый фреш в объятиях банановой нежности", "price": 489, "volume": "500мл"},
+            "cherry_cocoa": {"name": "Вишня-Какао", "desc": "Вишнёвый бодрячок с благородной горчинкой", "price": 489, "volume": "500мл"},
+            "strawberry_banana": {"name": "Клубника-Банан", "desc": "Классика жанра — сладкий дуэт с кислинкой!", "price": 489, "volume": "500мл"},
+            "cucumber_mint": {"name": "Огурец-Мята", "desc": "Лёгкий детокс-буст с ледяной свежестью", "price": 489, "volume": "500мл"},
+            "blueberry_banana": {"name": "Черника-Банан", "desc": "Черничный мусс с банановой нежностью", "price": 489, "volume": "500мл"},
+            "raspberry_apple": {"name": "Малина-Яблоко", "desc": "Ягодная свежесть с хрустящей кислинкой", "price": 489, "volume": "500мл"},
+        }
+    },
+    "top": {
+        "name": "⭐ Наш топ",
+        "description": "Самые популярные напитки",
+        "items": {
+            "pink_matcha_400": {"name": "Пинк Матча 400мл", "price": 409},
+            "pink_matcha_500": {"name": "Пинк Матча 500мл", "price": 459},
+            "pink_matcha_650": {"name": "Пинк Матча 650мл", "price": 509},
+            "pina_colada_400": {"name": "Пина Колада 400мл", "price": 349},
+            "pina_colada_500": {"name": "Пина Колада 500мл", "price": 399},
+            "pina_colada_650": {"name": "Пина Колада 650мл", "price": 449},
+            "coco_pink_500": {"name": "Коко Пинк 500мл", "price": 499},
+            "coco_pink_650": {"name": "Коко Пинк 650мл", "price": 549},
+            "dubai_chocolate_500": {"name": "Дубайский шоколад 500мл", "price": 599},
+            "dubai_chocolate_650": {"name": "Дубайский шоколад 650мл", "price": 649},
+            "dubai_chill_500": {"name": "Дубай Чил 500мл", "price": 599},
+            "dubai_chill_650": {"name": "Дубай Чил 650мл", "price": 649},
+        }
+    },
+    "waffles": {
+        "name": "🧇 Вафли",
+        "description": "Гонконгские вафли — хрустящие снаружи, тающие внутри",
+        "items": {
+            "chocolate_mix": {"name": "Шоколадный Микс", "price": 489},
+            "waffle_chicken": {"name": "Вафля с курицей", "price": 489},
+            "chocolate_oreo": {"name": "Шоколадный Орео", "price": 509},
+            "pink_purple": {"name": "Пинк Перпл", "price": 449},
+            "banana_nutella": {"name": "Банан Нутелла", "price": 449},
+        }
+    },
+    "blooms": {
+        "name": "🍵 Блумы",
+        "description": "Фруктовые напитки на основе чая с Джус Боллами внутри!",
+        "items": {
+            "kiwi_passionfruit_400": {"name": "Киви-Маракуйя Блум 400мл", "price": 349},
+            "kiwi_passionfruit_500": {"name": "Киви-Маракуйя Блум 500мл", "price": 399},
+            "kiwi_passionfruit_650": {"name": "Киви-Маракуйя Блум 650мл", "price": 449},
+            "guava_cherry_400": {"name": "Гуава-вишня Блум 400мл", "price": 349},
+            "guava_cherry_500": {"name": "Гуава-вишня Блум 500мл", "price": 399},
+            "guava_cherry_650": {"name": "Гуава-вишня Блум 650мл", "price": 449},
+            "raspberry_bloom_400": {"name": "МалинаБлум 400мл", "price": 349},
+            "raspberry_bloom_500": {"name": "МалинаБлум 500мл", "price": 399},
+            "raspberry_bloom_650": {"name": "МалинаБлум 650мл", "price": 449},
+            "cherry_pomegranate_400": {"name": "Вишня-гранат Блум 400мл", "price": 349},
+            "cherry_pomegranate_500": {"name": "Вишня-гранат Блум 500мл", "price": 399},
+            "cherry_pomegranate_650": {"name": "Вишня-гранат Блум 650мл", "price": 449},
+            "peach_bloom_400": {"name": "Персиковый Блум 400мл", "price": 349},
+            "peach_bloom_500": {"name": "Персиковый Блум 500мл", "price": 399},
+            "peach_bloom_650": {"name": "Персиковый Блум 650мл", "price": 449},
+            "strawberry_yuzu_400": {"name": "Клубника-Юдзу Блум 400мл", "price": 349},
+            "strawberry_yuzu_500": {"name": "Клубника-Юдзу Блум 500мл", "price": 399},
+            "strawberry_yuzu_650": {"name": "Клубника-Юдзу Блум 650мл", "price": 449},
+            "blueberry_lavender_400": {"name": "Черника-лаванда Блум 400мл", "price": 349},
+            "blueberry_lavender_500": {"name": "Черника-лаванда Блум 500мл", "price": 399},
+            "blueberry_lavender_650": {"name": "Черника-лаванда Блум 650мл", "price": 449},
+            "strawberry_passionfruit_400": {"name": "Клубника-маракуйя Блум 400мл", "price": 349},
+            "strawberry_passionfruit_500": {"name": "Клубника-маракуйя Блум 500мл", "price": 399},
+            "strawberry_passionfruit_650": {"name": "Клубника-маракуйя Блум 650мл", "price": 449},
+            "mango_passionfruit_400": {"name": "Манго-маракуйя Блум 400мл", "price": 399},
+            "mango_passionfruit_500": {"name": "Манго-маракуйя Блум 500мл", "price": 449},
+            "mango_passionfruit_650": {"name": "Манго-маракуйя Блум 650мл", "price": 499},
+        }
+    },
+    "freezy": {
+        "name": "🧊 Фризы",
+        "description": "Нежность со льдом, тающая на губах",
+        "items": {
+            "chocolate_oreo_500": {"name": "Шоколад Орео 500мл", "price": 449},
+            "chocolate_oreo_650": {"name": "Шоколад Орео 650мл", "price": 499},
+            "mango_500": {"name": "Манго 500мл", "price": 449},
+            "mango_650": {"name": "Манго 650мл", "price": 499},
+            "blueberry_500": {"name": "Черника 500мл", "price": 449},
+            "blueberry_650": {"name": "Черника 650мл", "price": 499},
+            "cherry_500": {"name": "Вишня 500мл", "price": 449},
+            "cherry_650": {"name": "Вишня 650мл", "price": 499},
+            "grape_500": {"name": "Виноград 500мл", "price": 449},
+            "grape_650": {"name": "Виноград 650мл", "price": 499},
+            "strawberry_500": {"name": "Клубника 500мл", "price": 449},
+            "strawberry_650": {"name": "Клубника 650мл", "price": 499},
+        }
+    },
+    "sparkly": {
+        "name": "✨ Спарклы",
+        "description": "Искрящиеся лимонады с ярким вкусом!",
+        "items": {
+            "mango_ginger": {"name": "Манго-имбирь", "price": 349},
+            "pineapple_lychee": {"name": "Ананас личи", "price": 349},
+            "apple_lime_lichi": {"name": "Яблоко-личи-лайм", "price": 349},
+            "mint_raspberry": {"name": "Мята Малина", "price": 349},
+            "kiwi_lime": {"name": "Киви-лайм", "price": 349},
+            "lime_curacao": {"name": "Лайм Кюрасао", "price": 349},
+            "citrus": {"name": "Цитрус", "price": 349},
+        }
+    },
+    "milky": {
+        "name": "🥛 Милки",
+        "description": "Молочные напитки на основе чая с тапиокой внутри!",
+        "items": {
+            "original_400": {"name": "Милк Оригинал 400мл", "price": 329},
+            "original_500": {"name": "Милк Оригинал 500мл", "price": 379},
+            "original_650": {"name": "Милк Оригинал 650мл", "price": 429},
+            "minty_400": {"name": "МинтиМилк 400мл", "price": 349},
+            "minty_500": {"name": "МинтиМилк 500мл", "price": 399},
+            "minty_650": {"name": "МинтиМилк 650мл", "price": 449},
+            "green_400": {"name": "ГринМилк 400мл", "price": 429},
+            "green_500": {"name": "ГринМилк 500мл", "price": 479},
+            "green_650": {"name": "ГринМилк 650мл", "price": 529},
+            "caramel_400": {"name": "КарамельМилк 400мл", "price": 399},
+            "caramel_500": {"name": "КарамельМилк 500мл", "price": 449},
+            "caramel_650": {"name": "КарамельМилк 650мл", "price": 499},
+            "purple_400": {"name": "ПерплМилк 400мл", "price": 399},
+            "purple_500": {"name": "ПерплМилк 500мл", "price": 449},
+            "purple_650": {"name": "ПерплМилк 650мл", "price": 499},
+            "pink_400": {"name": "ПинкМилк 400мл", "price": 399},
+            "pink_500": {"name": "ПинкМилк 500мл", "price": 449},
+            "pink_650": {"name": "ПинкМилк 650мл", "price": 499},
+            "taro_400": {"name": "ТароМилк 400мл", "price": 409},
+            "taro_500": {"name": "ТароМилк 500мл", "price": 459},
+            "taro_650": {"name": "ТароМилк 650мл", "price": 509},
+            "banana_400": {"name": "БананаМилк 400мл", "price": 409},
+            "banana_500": {"name": "БананаМилк 500мл", "price": 459},
+            "banana_650": {"name": "БананаМилк 650мл", "price": 509},
+            "coco_400": {"name": "КокоМилк 400мл", "price": 409},
+            "coco_500": {"name": "КокоМилк 500мл", "price": 459},
+            "coco_650": {"name": "КокоМилк 650мл", "price": 509},
+        }
+    },
+    "milkshake": {
+        "name": "🍦 Милкшейки",
+        "description": "Фруктовый микс со льдом",
+        "items": {
+            "classic": {"name": "Классика", "price": 449},
+            "chocolate": {"name": "Шоколад", "price": 449},
+            "strawberry": {"name": "Клубника", "price": 449},
+            "caramel": {"name": "Карамель", "price": 449},
+            "blueberry": {"name": "Черника", "price": 449},
+            "coffee": {"name": "Кофейный", "price": 449},
+        }
+    },
+    "coffee": {
+        "name": "☕ Кофе",
+        "description": "Настоящий волшебный эликсир",
+        "items": {
+            "banana_caramel_latte": {"name": "Бананово карамельный латте", "price": 389},
+            "ice_latte": {"name": "АйсЛатте", "price": 389},
+            "pistachio_latte": {"name": "Фисташковый латте", "price": 449},
+            "matcha_latte": {"name": "Матча латте", "price": 429},
+            "creamy_latte": {"name": "Сливочный латте", "price": 429},
+            "cappuccino_300": {"name": "Капучино 300мл", "price": 249},
+            "cappuccino_400": {"name": "Капучино 400мл", "price": 279},
+            "latte_300": {"name": "Латте 300мл", "price": 249},
+            "latte_400": {"name": "Латте 400мл", "price": 279},
+            "raf": {"name": "Раф", "price": 249},
+            "espresso": {"name": "Эспрессо", "price": 190},
+            "americano": {"name": "Американо", "price": 190},
+        }
+    },
+    "extras": {
+        "name": "➕ Дополнительно",
+        "description": "Добавки к напиткам",
+        "items": {
+            "juice_balls": {"name": "Джус Боллы", "price": 99},
+            "tapioca": {"name": "Тапиока", "price": 79},
+            "espresso_shot": {"name": "Шот эспрессо", "price": 89},
+            "syrup": {"name": "Сироп", "price": 30},
+            "cheese_cap": {"name": "Сырная шапка", "price": 99},
+            "coconut_jelly": {"name": "Кокосовое желе", "price": 79},
+            "alt_milk": {"name": "Альтернативное молоко", "price": 90},
+        }
+    },
+}
+
+# Порядок категорий для отображения
+CATEGORY_ORDER = ["top", "smoothie", "blooms", "milky", "freezy", "sparkly", "milkshake", "waffles", "coffee", "extras"]
